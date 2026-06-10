@@ -1,0 +1,3 @@
+Adam,60
+Riki,66
+Erico,55
